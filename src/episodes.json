@@ -569,6 +569,204 @@
       "video": null,
       "summary": "Gauge wants to take down the \"Bridge ices before road\" sign. Why would a bridge freeze first?",
       "art": "ep-bridge-ices-first"
+    },
+    {
+      "slug": "golf-ball-dimples",
+      "title": "Why do golf balls have dimples?",
+      "category": "objects",
+      "length": "31 sec",
+      "premiere": "2026-12-14",
+      "premiereLabel": "Mon Dec 14",
+      "video": null,
+      "summary": "Gauge thinks the dimples are damage and wants to sand the ball smooth. Fitz says a smooth ball has more drag. So what do the dimples do?",
+      "art": "ep-golf-ball-dimples"
+    },
+    {
+      "slug": "snowflake-six-sides",
+      "title": "Why do snowflakes have six sides?",
+      "category": "animals",
+      "length": "33 sec",
+      "premiere": "2026-12-15",
+      "premiereLabel": "Tue Dec 15",
+      "video": null,
+      "summary": "Gauge wonders if the cloud stamps out every snowflake with six arms. Fitz says the shape comes from the ice itself.",
+      "art": "ep-snowflake-six-sides"
+    },
+    {
+      "slug": "tunnel-entrance-lights",
+      "title": "Why are tunnel lights brightest at the entrance?",
+      "category": "roads",
+      "length": "29 sec",
+      "premiere": "2026-12-16",
+      "premiereLabel": "Wed Dec 16",
+      "video": null,
+      "summary": "Gauge wants to dim the entrance lights to match the inside. Why is the first stretch of a tunnel lit so brightly on purpose?",
+      "art": "ep-tunnel-entrance-lights"
+    },
+    {
+      "slug": "gas-pump-click-off",
+      "title": "How does a gas pump know to click off?",
+      "category": "machines",
+      "length": "31 sec",
+      "premiere": "2026-12-17",
+      "premiereLabel": "Thu Dec 17",
+      "video": null,
+      "summary": "Gauge wants to add a sensor and a battery to the nozzle. Fitz says it already has one: a tiny hole near the tip.",
+      "art": "ep-gas-pump-click-off"
+    },
+    {
+      "slug": "lighthouse-stripes",
+      "title": "Why do lighthouses have different stripes?",
+      "category": "buildings",
+      "length": "35 sec",
+      "premiere": "2026-12-18",
+      "premiereLabel": "Fri Dec 18",
+      "video": null,
+      "summary": "Gauge wants to paint every lighthouse plain white. Why did the tall towers of the Outer Banks each get their own pattern?",
+      "art": "ep-lighthouse-stripes"
+    },
+    {
+      "slug": "transformer-hum",
+      "title": "Why do transformers hum?",
+      "category": "electricity",
+      "length": "34 sec",
+      "premiere": "2026-12-19",
+      "premiereLabel": "Sat Dec 19",
+      "video": null,
+      "summary": "Gauge hears the transformer buzzing and decides something must be loose. Where does that steady hum really come from?",
+      "art": "ep-transformer-hum"
+    },
+    {
+      "slug": "thermos-vacuum",
+      "title": "How does a thermos keep things hot and cold?",
+      "category": "objects",
+      "length": "34 sec",
+      "premiere": "2026-12-20",
+      "premiereLabel": "Sun Dec 20",
+      "video": null,
+      "summary": "Gauge figures a thermos needs a heater for soup and ice for juice. Fitz says it's just two walls with almost no air between them.",
+      "art": "ep-thermos-vacuum"
+    },
+    {
+      "slug": "bicycle-balance",
+      "title": "Why doesn't a moving bike fall over?",
+      "category": "machines",
+      "length": "35 sec",
+      "premiere": "2026-12-21",
+      "premiereLabel": "Mon Dec 21",
+      "video": null,
+      "summary": "Gauge says the spinning wheels are gyroscopes. Easy. Researchers built a bike that shows that isn't the whole story.",
+      "art": "ep-bicycle-balance"
+    },
+    {
+      "slug": "reindeer-eyes",
+      "title": "Why do reindeer eyes change color in winter?",
+      "category": "animals",
+      "length": "35 sec",
+      "premiere": "2026-12-22",
+      "premiereLabel": "Tue Dec 22",
+      "video": null,
+      "summary": "Reindeer eyes turn from gold to blue in winter. Gauge asks if that's just for show. What's the leading explanation?",
+      "art": "ep-reindeer-eyes"
+    },
+    {
+      "slug": "truss-bridge-triangles",
+      "title": "Why are so many bridges made of triangles?",
+      "category": "roads",
+      "length": "32 sec",
+      "premiere": "2026-12-23",
+      "premiereLabel": "Wed Dec 23",
+      "video": null,
+      "summary": "Gauge says squares are simpler and wants to build the bridge from squares. What happens when Fitz pushes on a square frame?",
+      "art": "ep-truss-bridge-triangles"
+    },
+    {
+      "slug": "christmas-light-strings",
+      "title": "Why doesn't one dead bulb kill the whole light string?",
+      "category": "electricity",
+      "length": "35 sec",
+      "premiere": "2026-12-24",
+      "premiereLabel": "Thu Dec 24",
+      "video": null,
+      "summary": "One bulb burned out, and Gauge wants to swap the whole string before it goes dark. So why is it still lit?",
+      "art": "ep-christmas-light-strings"
+    },
+    {
+      "slug": "swiss-cheese-holes",
+      "title": "Why does Swiss cheese have holes?",
+      "category": "objects",
+      "length": "37 sec",
+      "premiere": "2026-12-25",
+      "premiereLabel": "Fri Dec 25",
+      "video": null,
+      "summary": "Gauge wants to patch the holes. Fitz says they're gas bubbles. So why do the bubbles start where they do?",
+      "art": "ep-swiss-cheese-holes"
+    },
+    {
+      "slug": "wall-anchor-plates",
+      "title": "Why do old brick buildings have metal stars on the walls?",
+      "category": "buildings",
+      "length": "33 sec",
+      "premiere": "2026-12-26",
+      "premiereLabel": "Sat Dec 26",
+      "video": null,
+      "summary": "Gauge calls the metal stars pure decoration and wants to add more. There's usually more to a star than you can see.",
+      "art": "ep-wall-anchor-plates"
+    },
+    {
+      "slug": "helicopter-tail-rotor",
+      "title": "Why do helicopters need a tail rotor?",
+      "category": "machines",
+      "length": "34 sec",
+      "premiere": "2026-12-27",
+      "premiereLabel": "Sun Dec 27",
+      "video": null,
+      "summary": "Gauge says the little fan on the tail looks extra and wants to cut it off. What is the engine really doing to the body?",
+      "art": "ep-helicopter-tail-rotor"
+    },
+    {
+      "slug": "windshield-dots",
+      "title": "Why do car windshields have black dots?",
+      "category": "machines",
+      "length": "36 sec",
+      "premiere": "2026-12-28",
+      "premiereLabel": "Mon Dec 28",
+      "video": null,
+      "summary": "Gauge thinks the black dots are a factory mess and wants to scrape them off. Fitz says they're ceramic paint, baked into the glass.",
+      "art": "ep-windshield-dots"
+    },
+    {
+      "slug": "polar-bear-fur",
+      "title": "Why does polar bear fur look white?",
+      "category": "animals",
+      "length": "36 sec",
+      "premiere": "2026-12-29",
+      "premiereLabel": "Tue Dec 29",
+      "video": null,
+      "summary": "Gauge thinks clear polar bear hairs pipe sunlight down to the skin. Fitz says that's a famous myth, and a physicist tested real hairs.",
+      "art": "ep-polar-bear-fur"
+    },
+    {
+      "slug": "escalator-grooves",
+      "title": "Why do escalator steps have grooves?",
+      "category": "city",
+      "length": "32 sec",
+      "premiere": "2026-12-30",
+      "premiereLabel": "Wed Dec 30",
+      "video": null,
+      "summary": "Gauge thinks the grooves just trap dirt and wants to fill them in flat. Fitz points to the comb at each end of the escalator.",
+      "art": "ep-escalator-grooves"
+    },
+    {
+      "slug": "firework-shells",
+      "title": "Why are fireworks round?",
+      "category": "objects",
+      "length": "33 sec",
+      "premiere": "2026-12-31",
+      "premiereLabel": "Thu Dec 31",
+      "video": null,
+      "summary": "Gauge thinks a firework is just a bang and wants to pack the shell any old way. Fitz says the bang doesn't pick the shape.",
+      "art": "ep-firework-shells"
     }
   ]
 }

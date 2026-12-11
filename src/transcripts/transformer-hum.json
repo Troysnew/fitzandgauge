@@ -1,0 +1,22 @@
+[
+ {
+  "speaker": "gauge",
+  "text": "This transformer is buzzing. Something must be loose, so I'll tighten it."
+ },
+ {
+  "speaker": "fitz",
+  "text": "Hold on. Most of that hum comes from the steel core itself.\nThe core is stacked steel sheets. Each time the magnetic field flips, the steel stretches and shrinks a tiny bit."
+ },
+ {
+  "speaker": "gauge",
+  "text": "How often does it flip?"
+ },
+ {
+  "speaker": "fitz",
+  "text": "Twice every cycle. On a 60 hertz grid, that's 120 times a second, so you hear about 120 hertz."
+ },
+ {
+  "speaker": "gauge",
+  "text": "Ooh, what else is built weird? Subscribe and let's find out."
+ }
+]

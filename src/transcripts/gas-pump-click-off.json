@@ -1,0 +1,22 @@
+[
+ {
+  "speaker": "gauge",
+  "text": "How does it know the tank is full? I'll add a sensor and a battery."
+ },
+ {
+  "speaker": "fitz",
+  "text": "Wait. It already has one. A tiny hole near the tip.\nA tube runs from that hole into the handle. The flowing fuel pulls air in through it."
+ },
+ {
+  "speaker": "gauge",
+  "text": "And when the tank fills up?"
+ },
+ {
+  "speaker": "fitz",
+  "text": "Fuel covers the hole, so no air gets in. The suction moves a diaphragm, a latch lets go, and a spring shuts the valve."
+ },
+ {
+  "speaker": "gauge",
+  "text": "Ooh, what else is built weird? Subscribe and let's find out."
+ }
+]

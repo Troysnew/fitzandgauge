@@ -1,0 +1,22 @@
+[
+ {
+  "speaker": "gauge",
+  "text": "One bulb burned out. I'll swap the whole string before it goes dark."
+ },
+ {
+  "speaker": "fitz",
+  "text": "Hold on, it's still lit. In a series string, current runs through every bulb in turn, so one broken filament should open the circuit."
+ },
+ {
+  "speaker": "gauge",
+  "text": "So why didn't it?"
+ },
+ {
+  "speaker": "fitz",
+  "text": "Many mini bulbs have a shunt, a thin coated wire wrapped beneath the filament.\nWhen the filament fails, the coating breaks down, and current flows through the shunt instead. The circuit stays closed, so the rest stay lit."
+ },
+ {
+  "speaker": "gauge",
+  "text": "Ooh, what else is built weird? Subscribe and let's find out."
+ }
+]
